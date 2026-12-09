@@ -1,0 +1,14 @@
+{
+  "name": "Ember",
+  "description": "Warm charcoal with a glowing orange accent",
+  "scheme": "dark",
+  "colors": {
+    "background": "#1a1412",
+    "surface": "#261d1a",
+    "press": "#100c0b",
+    "text": "#f4e9e2",
+    "subtext": "#b8a49a",
+    "accent": "#ff7a3d",
+    "accentText": "#1a1412"
+  }
+}

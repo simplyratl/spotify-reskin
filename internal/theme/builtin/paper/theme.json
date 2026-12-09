@@ -1,0 +1,16 @@
+{
+  "name": "Paper",
+  "description": "A light theme: off-white paper and ink",
+  "scheme": "light",
+  "colors": {
+    "background": "#f6f3ee",
+    "surface": "#ffffff",
+    "highlight": "#ece7df",
+    "press": "#e6e0d6",
+    "text": "#1d1b18",
+    "subtext": "#5f5a52",
+    "border": "#ddd6ca",
+    "accent": "#2f6f4f",
+    "accentText": "#ffffff"
+  }
+}

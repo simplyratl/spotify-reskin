@@ -1,0 +1,57 @@
+{
+  "name": "Noir",
+  "description": "Near-black and cover-led, with split album and podcast pages and the Glass floating player",
+  "scheme": "dark",
+  "colors": {
+    "background": "#0b0b0c",
+    "frame": "#000000",
+    "library": "#121214",
+    "surface": "#1d1d20",
+    "press": "#050505",
+    "text": "#ffffff",
+    "subtext": "#a1a1a8",
+    "accent": "#1ed760",
+    "accentText": "#04140a"
+  },
+  "hide": [
+    "home-ads",
+    "browse-button",
+    "whats-new",
+    "friend-activity",
+    "library-footer",
+    "times",
+    "miniplayer",
+    "fullscreen",
+    "now-playing-view"
+  ],
+  "features": [
+    "cover-player",
+    "home-rows",
+    "artist-tabs",
+    "library-nav",
+    "discover",
+    "playlist-tools",
+    "motion",
+    "icons",
+    "tooltips",
+    "queue",
+    "search"
+  ],
+  "layout": {
+    "playerStyle": "floating",
+    "glass": true,
+    "ambientGlow": 12,
+    "panelGap": 0,
+    "panelRadius": 0,
+    "coverRadius": 8,
+    "playerHeight": 72,
+    "progressHeight": 4,
+    "font": "-apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Helvetica Neue\"",
+    "titleFont": "-apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"Helvetica Neue\"",
+    "hideScrollbars": true,
+    "typeCues": true,
+    "pageLayout": "split",
+    "pageTint": true,
+    "searchAlign": "left"
+  }
+}

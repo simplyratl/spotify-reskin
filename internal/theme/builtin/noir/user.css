@@ -1,0 +1,16 @@
+/* Track rows as soft, rounded strips. */
+[data-testid=tracklist-row] {
+  border-radius: 10px;
+}
+
+/* Section headings: smaller and tighter. */
+#main-view section h2 {
+  letter-spacing: -0.01em;
+}
+
+/* The library's own heading sits quieter above the menu. */
+#Desktop_LeftSidebar_Id header h1,
+#Desktop_LeftSidebar_Id header [role=heading] {
+  font-size: 15px !important;
+  letter-spacing: 0;
+}

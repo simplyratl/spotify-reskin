@@ -1,0 +1,5 @@
+/* Rounder cover art and cards. */
+img[data-testid="card-image"],
+[data-testid="cover-art-image"] {
+  border-radius: 12px;
+}

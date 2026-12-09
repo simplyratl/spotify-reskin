@@ -1,0 +1,14 @@
+{
+  "name": "Midnight",
+  "description": "Deep navy with a soft violet accent",
+  "scheme": "dark",
+  "colors": {
+    "background": "#0d1021",
+    "surface": "#171b33",
+    "press": "#080a16",
+    "text": "#e6e8f5",
+    "subtext": "#9da3c4",
+    "accent": "#8b7cf6",
+    "accentText": "#0d1021"
+  }
+}

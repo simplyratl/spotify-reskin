@@ -1,0 +1,14 @@
+{
+  "name": "Mint",
+  "description": "Cool slate with a fresh mint accent and rounded cover art",
+  "scheme": "dark",
+  "colors": {
+    "background": "#11181a",
+    "surface": "#1a2427",
+    "press": "#0a0f10",
+    "text": "#e3f2ef",
+    "subtext": "#94aeaa",
+    "accent": "#5ee6b8",
+    "accentText": "#0b1a16"
+  }
+}

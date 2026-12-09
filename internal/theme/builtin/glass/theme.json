@@ -1,0 +1,58 @@
+{
+  "name": "Glass",
+  "description": "Quiet, dark and minimal: a short sidebar, a Discover page, gentle motion and a floating glass player",
+  "scheme": "dark",
+  "colors": {
+    "background": "#121214",
+    "frame": "#09090a",
+    "library": "#09090a",
+    "surface": "#1c1c1f",
+    "highlight": "#1f1f23",
+    "press": "#0c0c0d",
+    "text": "#f5f5f7",
+    "subtext": "#8e8e93",
+    "border": "#26262a",
+    "accent": "#1ed760",
+    "accentText": "#04140a"
+  },
+  "hide": [
+    "home-ads",
+    "home-chips",
+    "browse-button",
+    "whats-new",
+    "friend-activity",
+    "library-footer",
+    "times",
+    "miniplayer",
+    "fullscreen",
+    "now-playing-view"
+  ],
+  "features": [
+    "cover-player",
+    "home-rows",
+    "home",
+    "library-nav",
+    "discover",
+    "artist-page",
+    "playlist-tools",
+    "motion",
+    "icons",
+    "tooltips",
+    "queue",
+    "search"
+  ],
+  "layout": {
+    "playerStyle": "floating",
+    "glass": true,
+    "ambientGlow": 6,
+    "panelGap": 8,
+    "panelRadius": 16,
+    "coverRadius": 8,
+    "playerHeight": 68,
+    "progressHeight": 3,
+    "font": "-apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Helvetica Neue\"",
+    "titleFont": "-apple-system, BlinkMacSystemFont, \"SF Pro Display\", \"Helvetica Neue\"",
+    "hideScrollbars": true,
+    "typeCues": true
+  }
+}
